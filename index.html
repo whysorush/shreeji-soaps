@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shreeji Soaps - Natural and herbal soaps made with love and care using pure, skin-friendly ingredients. Order via WhatsApp.">
+    <meta name="keywords" content="natural soap, herbal soap, handmade soap, organic soap, neem soap, aloe vera soap, India">
+    <title>Shreeji Soaps | Pure Care, Naturally</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest: #1a472a;
+            --forest-light: #2d5a3d;
+            --sage: #4a7c59;
+            --sage-light: #6b9b7a;
+            --mint: #98d4aa;
+            --mint-light: #c8e6d0;
+            --cream: #faf9f6;
+            --cream-warm: #f5f1eb;
+            --gold: #c9a962;
+            --gold-light: #e8d5a3;
+            --white: #ffffff;
+            --text-dark: #1a2e1c;
+            --text-muted: #5a6b5c;
+            --text-light: #8a9b8c;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body: 'DM Sans', sans-serif;
+            --glass: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.3);
+            --glass-shadow: 0 8px 32px rgba(31, 38, 135, 0.07);
+            --shadow-sm: 0 2px 8px rgba(26, 71, 42, 0.06);
+            --shadow-md: 0 4px 20px rgba(26, 71, 42, 0.08);
+            --shadow-lg: 0 8px 40px rgba(26, 71, 42, 0.12);
+            --shadow-xl: 0 20px 60px rgba(26, 71, 42, 0.15);
+            --radius-sm: 12px;
+            --radius-md: 20px;
+            --radius-lg: 32px;
+            --radius-xl: 48px;
+            --radius-full: 9999px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            background: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        .bg-pattern {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+        .bg-gradient-1 {
+            position: absolute;
+            width: 800px; height: 800px;
+            background: radial-gradient(circle, rgba(152, 212, 170, 0.3) 0%, transparent 70%);
+            top: -200px; right: -200px;
+            animation: float1 20s ease-in-out infinite;
+        }
+        .bg-gradient-2 {
+            position: absolute;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(201, 169, 98, 0.15) 0%, transparent 70%);
+            bottom: -100px; left: -100px;
+            animation: float2 25s ease-in-out infinite;
+        }
+        .bg-gradient-3 {
+            position: absolute;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(74, 124, 89, 0.1) 0%, transparent 70%);
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            animation: float3 30s ease-in-out infinite;
+        }
+        @keyframes float1 {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(-50px, 50px) scale(1.1); }
+            66% { transform: translate(30px, -30px) scale(0.95); }
+        }
+        @keyframes float2 {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(80px, -40px) scale(1.15); }
+        }
+        @keyframes float3 {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.2); }
+        }
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            padding: 1rem 2rem;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav.scrolled { padding: 0.6rem 2rem; }
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-full);
+            padding: 0.5rem 0.5rem 0.5rem 1.5rem;
+            box-shadow: var(--glass-shadow);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav.scrolled .nav-container {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: var(--shadow-md);
+        }
+        .nav-logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+        .nav-logo img { height: 45px; width: auto; transition: transform 0.3s ease; }
+        .nav-logo:hover img { transform: scale(1.05); }
+        .nav-links { display: flex; gap: 0.5rem; list-style: none; }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: var(--radius-full);
+            transition: all 0.3s ease;
+        }
+        .nav-links a:hover { background: rgba(74, 124, 89, 0.1); color: var(--sage); }
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: linear-gradient(135deg, var(--forest) 0%, var(--sage) 100%);
+            color: var(--white);
+            padding: 0.8rem 1.6rem;
+            border-radius: var(--radius-full);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(26, 71, 42, 0.3);
+        }
+        .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(26, 71, 42, 0.4); }
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            position: relative;
+            transition: background 0.3s ease;
+        }
+        .mobile-menu-btn:hover { background: rgba(74, 124, 89, 0.1); }
+        .hamburger { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 20px; }
+        .hamburger span {
+            display: block;
+            width: 100%; height: 2px;
+            background: var(--forest);
+            margin: 5px 0;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 7rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .hero-content { position: relative; z-index: 2; }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: linear-gradient(135deg, rgba(152, 212, 170, 0.3) 0%, rgba(201, 169, 98, 0.2) 100%);
+            backdrop-filter: blur(10px);
+            padding: 0.7rem 1.4rem;
+            border-radius: var(--radius-full);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--forest);
+            margin-bottom: 2rem;
+            border: 1px solid rgba(152, 212, 170, 0.4);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        .hero-badge-dot {
+            width: 8px; height: 8px;
+            background: var(--sage);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+            font-weight: 600;
+            line-height: 1.1;
+            color: var(--forest);
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s ease 0.1s forwards;
+            opacity: 0;
+        }
+        .hero-title-accent {
+            background: linear-gradient(135deg, var(--sage) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-tagline {
+            font-family: var(--font-display);
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            font-weight: 400;
+            font-style: italic;
+            color: var(--sage);
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+            opacity: 0;
+        }
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+            animation: fadeInUp 0.8s ease 0.3s forwards;
+            opacity: 0;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+            opacity: 0;
+        }
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            background: var(--white);
+            padding: 1rem 1.4rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            border: 1px solid rgba(74, 124, 89, 0.1);
+            transition: all 0.3s ease;
+        }
+        .hero-feature:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--mint);
+        }
+        .feature-icon {
+            width: 36px; height: 36px;
+            background: linear-gradient(135deg, var(--mint-light) 0%, var(--mint) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            animation: fadeInUp 0.8s ease 0.5s forwards;
+            opacity: 0;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.7rem;
+            padding: 1.1rem 2.2rem;
+            border-radius: var(--radius-full);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--forest) 0%, var(--sage) 100%);
+            color: var(--white);
+            box-shadow: 0 4px 20px rgba(26, 71, 42, 0.35);
+        }
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        .btn-primary:hover::before { left: 100%; }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(26, 71, 42, 0.45); }
+        .btn-secondary {
+            background: var(--white);
+            color: var(--forest);
+            border: 2px solid var(--mint);
+            box-shadow: var(--shadow-sm);
+        }
+        .btn-secondary:hover {
+            background: var(--mint-light);
+            border-color: var(--mint-light);
+            transform: translateY(-3px);
+        }
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1s ease 0.3s forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn { to { opacity: 1; } }
+        .hero-image-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 550px;
+        }
+        .hero-logo-main {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            animation: floatLogo 6s ease-in-out infinite;
+        }
+        .hero-logo-main img {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(26, 71, 42, 0.15));
+        }
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .hero-decoration {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .deco-1 {
+            width: 300px; height: 300px;
+            background: linear-gradient(135deg, var(--mint) 0%, transparent 70%);
+            top: -50px; right: -50px;
+            opacity: 0.4;
+            animation: rotate 30s linear infinite;
+        }
+        .deco-2 {
+            width: 200px; height: 200px;
+            background: linear-gradient(135deg, var(--gold-light) 0%, transparent 70%);
+            bottom: 0; left: -30px;
+            opacity: 0.5;
+            animation: rotate 25s linear infinite reverse;
+        }
+        .deco-3 {
+            width: 100px; height: 100px;
+            background: var(--sage-light);
+            top: 20%; left: 10%;
+            opacity: 0.2;
+            animation: pulse 4s ease-in-out infinite;
+        }
+        @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .floating-element {
+            position: absolute;
+            font-size: 2rem;
+            animation: floatElement 5s ease-in-out infinite;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+        }
+        .float-1 { top: 5%; left: 15%; animation-delay: 0s; }
+        .float-2 { top: 15%; right: 10%; animation-delay: 1s; }
+        .float-3 { bottom: 25%; left: 5%; animation-delay: 2s; }
+        .float-4 { bottom: 10%; right: 15%; animation-delay: 1.5s; }
+        .float-5 { top: 40%; right: 0%; animation-delay: 0.5s; }
+        @keyframes floatElement {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+        .products {
+            padding: 8rem 2rem;
+            position: relative;
+        }
+        .products-bg {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(180deg, var(--cream) 0%, var(--white) 30%, var(--white) 70%, var(--cream) 100%);
+            z-index: -1;
+        }
+        .section-container { max-width: 1300px; margin: 0 auto; position: relative; }
+        .section-header { text-align: center; margin-bottom: 5rem; }
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--sage);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 1.2rem;
+        }
+        .section-label::before, .section-label::after {
+            content: '';
+            width: 40px; height: 1px;
+            background: linear-gradient(90deg, transparent, var(--sage), transparent);
+        }
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            color: var(--forest);
+            margin-bottom: 1.2rem;
+        }
+        .section-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        .product-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(74, 124, 89, 0.08);
+            cursor: pointer;
+        }
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--mint), var(--sage), var(--forest));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(152, 212, 170, 0.05) 0%, rgba(201, 169, 98, 0.05) 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            pointer-events: none;
+        }
+        .product-card:hover { transform: translateY(-12px); box-shadow: var(--shadow-xl); }
+        .product-card:hover::before { transform: scaleX(1); }
+        .product-card:hover::after { opacity: 1; }
+        .product-icon-wrapper { width: 90px; height: 90px; margin: 0 auto 1.5rem; position: relative; }
+        .product-icon {
+            width: 100%; height: 100%;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            z-index: 1;
+        }
+        .product-icon-ring {
+            position: absolute;
+            top: -5px; left: -5px; right: -5px; bottom: -5px;
+            border: 2px dashed var(--mint);
+            border-radius: 50%;
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+        .product-card:hover .product-icon { transform: scale(1.1) rotate(5deg); }
+        .product-card:hover .product-icon-ring { opacity: 1; animation: spinRing 8s linear infinite; }
+        @keyframes spinRing { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .product-name {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--forest);
+            margin-bottom: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+        .product-benefit {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+        }
+        .product-neem .product-icon { background: linear-gradient(135deg, #a8e6cf 0%, #56ab2f 100%); }
+        .product-aloe .product-icon { background: linear-gradient(135deg, #b8e994 0%, #44bd32 100%); }
+        .product-goat .product-icon { background: linear-gradient(135deg, #ffeaa7 0%, #dfe6e9 100%); }
+        .product-orange .product-icon { background: linear-gradient(135deg, #ffecd2 0%, #fcb045 100%); }
+        .product-redrose .product-icon { background: linear-gradient(135deg, #ffecd2 0%, #e74c3c 100%); }
+        .product-pinkrose .product-icon { background: linear-gradient(135deg, #ffeef8 0%, #ff6b9d 100%); }
+        .product-papaya .product-icon { background: linear-gradient(135deg, #ffe5b4 0%, #ff9f43 100%); }
+        .product-tan .product-icon { background: linear-gradient(135deg, #ffd9b3 0%, #cd853f 100%); }
+        .product-multani .product-icon { background: linear-gradient(135deg, #e8dcc4 0%, #a0826d 100%); }
+        .product-mulethi .product-icon { background: linear-gradient(135deg, #fff5e6 0%, #d4a574 100%); }
+        .product-lavender .product-icon { background: linear-gradient(135deg, #e8daef 0%, #9b59b6 100%); }
+        .product-custom .product-icon { background: linear-gradient(135deg, var(--mint-light) 0%, var(--forest) 100%); }
+        .products-cta {
+            text-align: center;
+            padding: 3rem;
+            background: linear-gradient(135deg, rgba(152, 212, 170, 0.15) 0%, rgba(201, 169, 98, 0.1) 100%);
+            border-radius: var(--radius-xl);
+            border: 1px solid rgba(152, 212, 170, 0.3);
+        }
+        .cta-text {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--forest);
+            margin-bottom: 1.5rem;
+        }
+        .about {
+            padding: 8rem 2rem;
+            background: linear-gradient(135deg, var(--forest) 0%, var(--sage) 50%, var(--forest-light) 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        .about-pattern {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(255,255,255,0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255,255,255,0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        .about-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .about .section-label { color: var(--mint); }
+        .about .section-label::before, .about .section-label::after {
+            background: linear-gradient(90deg, transparent, var(--mint), transparent);
+        }
+        .about .section-title { color: var(--white); }
+        .about-logo { width: 150px; height: auto; margin-bottom: 2rem; filter: brightness(1.1); }
+        .about-text {
+            font-size: 1.25rem;
+            line-height: 2;
+            opacity: 0.95;
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .about-values { display: flex; justify-content: center; flex-wrap: wrap; gap: 2.5rem; }
+        .value-item { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+        .value-icon {
+            width: 80px; height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            transition: all 0.4s ease;
+        }
+        .value-item:hover .value-icon {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .value-text { font-family: var(--font-display); font-size: 1.15rem; font-weight: 500; }
+        .contact { padding: 8rem 2rem; background: var(--cream); }
+        .contact-container { max-width: 1100px; margin: 0 auto; }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        .contact-info {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(74, 124, 89, 0.08);
+        }
+        .contact-info h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            color: var(--forest);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            margin-bottom: 1.2rem;
+            padding: 1.2rem 1.5rem;
+            background: var(--cream);
+            border-radius: var(--radius-lg);
+            transition: all 0.4s ease;
+            border: 1px solid transparent;
+        }
+        .contact-item:hover {
+            background: var(--mint-light);
+            transform: translateX(8px);
+            border-color: var(--mint);
+        }
+        .contact-icon {
+            width: 50px; height: 50px;
+            background: linear-gradient(135deg, var(--forest) 0%, var(--sage) 100%);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        .contact-details { flex: 1; }
+        .contact-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.3rem;
+        }
+        .contact-value { font-weight: 600; color: var(--text-dark); font-size: 1.05rem; }
+        .contact-value a { color: var(--forest); text-decoration: none; transition: color 0.3s ease; }
+        .contact-value a:hover { color: var(--sage); }
+        .contact-buttons { display: flex; flex-direction: column; justify-content: center; gap: 1.2rem; }
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            padding: 1.3rem 2rem;
+            border-radius: var(--radius-lg);
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .contact-btn::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        .contact-btn:hover::before { left: 100%; }
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: var(--white);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.35);
+        }
+        .btn-whatsapp:hover { transform: translateY(-4px); box-shadow: 0 12px 35px rgba(37, 211, 102, 0.45); }
+        .btn-instagram {
+            background: linear-gradient(135deg, #833AB4 0%, #FD1D1D 50%, #F77737 100%);
+            color: var(--white);
+            box-shadow: 0 6px 25px rgba(131, 58, 180, 0.35);
+        }
+        .btn-instagram:hover { transform: translateY(-4px); box-shadow: 0 12px 35px rgba(131, 58, 180, 0.45); }
+        .btn-channel {
+            background: linear-gradient(135deg, var(--forest) 0%, var(--sage) 100%);
+            color: var(--white);
+            box-shadow: 0 6px 25px rgba(26, 71, 42, 0.35);
+        }
+        .btn-channel:hover { transform: translateY(-4px); box-shadow: 0 12px 35px rgba(26, 71, 42, 0.45); }
+        .footer {
+            background: var(--forest);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .footer-content { max-width: 1200px; margin: 0 auto; text-align: center; }
+        .footer-logo { width: 120px; height: auto; margin-bottom: 1.5rem; filter: brightness(1.2); }
+        .footer-tagline {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+        .footer-social { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
+        .social-link {
+            width: 45px; height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .social-link:hover { background: var(--sage); transform: translateY(-4px); }
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        .floating-whatsapp { position: fixed; bottom: 2rem; right: 2rem; z-index: 99; }
+        .floating-whatsapp a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 65px; height: 65px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            border-radius: 50%;
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.5);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+        .floating-whatsapp a::before {
+            content: '';
+            position: absolute;
+            width: 100%; height: 100%;
+            background: inherit;
+            border-radius: 50%;
+            animation: ripple 2s ease-out infinite;
+        }
+        @keyframes ripple {
+            0% { transform: scale(1); opacity: 0.5; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        .floating-whatsapp a:hover { transform: scale(1.1); box-shadow: 0 10px 40px rgba(37, 211, 102, 0.6); }
+        .floating-whatsapp svg { width: 32px; height: 32px; fill: white; position: relative; z-index: 1; }
+        .floating-tooltip {
+            position: absolute;
+            right: 80px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--white);
+            color: var(--forest);
+            padding: 0.8rem 1.2rem;
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: var(--shadow-md);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        .floating-tooltip::after {
+            content: '';
+            position: absolute;
+            right: -8px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 8px solid transparent;
+            border-left-color: var(--white);
+        }
+        .floating-whatsapp:hover .floating-tooltip { opacity: 1; visibility: visible; }
+        .mobile-menu {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(250, 249, 246, 0.98);
+            backdrop-filter: blur(20px);
+            z-index: 200;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s ease;
+        }
+        .mobile-menu.active { opacity: 1; visibility: visible; }
+        .mobile-menu-close {
+            position: absolute;
+            top: 2rem; right: 2rem;
+            background: none;
+            border: none;
+            font-size: 2.5rem;
+            cursor: pointer;
+            color: var(--forest);
+            transition: transform 0.3s ease;
+        }
+        .mobile-menu-close:hover { transform: rotate(90deg); }
+        .mobile-menu a {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: var(--forest);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .mobile-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px; left: 0;
+            width: 0; height: 3px;
+            background: var(--sage);
+            transition: width 0.3s ease;
+        }
+        .mobile-menu a:hover::after { width: 100%; }
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        @media (max-width: 1024px) {
+            .nav-links, .nav-cta { display: none; }
+            .mobile-menu-btn { display: block; }
+            .hero-container { grid-template-columns: 1fr; text-align: center; }
+            .hero-description { margin: 0 auto 2.5rem; }
+            .hero-features, .hero-buttons { justify-content: center; }
+            .hero-visual { order: -1; margin-bottom: 2rem; }
+            .hero-image-wrapper { max-width: 400px; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+            .hero { padding: 6rem 1.5rem 3rem; }
+            .hero-feature { padding: 0.8rem 1rem; font-size: 0.85rem; }
+            .feature-icon { width: 30px; height: 30px; font-size: 0.9rem; }
+            .products-grid { grid-template-columns: 1fr; }
+            .product-card { padding: 1.8rem; }
+            .about-values { gap: 1.5rem; }
+            .value-icon { width: 65px; height: 65px; font-size: 1.6rem; }
+            .contact-info { padding: 2rem; }
+            .floating-whatsapp { bottom: 1.5rem; right: 1.5rem; }
+            .floating-whatsapp a { width: 58px; height: 58px; }
+            .floating-tooltip { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern">
+        <div class="bg-gradient-1"></div>
+        <div class="bg-gradient-2"></div>
+        <div class="bg-gradient-3"></div>
+    </div>
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="logo.jpeg" alt="Shreeji Soaps Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Our Soaps</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="https://wa.me/919328711196" target="_blank" class="nav-cta">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Order Now
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+                <div class="hamburger"><span></span><span></span><span></span></div>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Close">×</button>
+        <a href="#home" onclick="toggleMobileMenu()">Home</a>
+        <a href="#products" onclick="toggleMobileMenu()">Our Soaps</a>
+        <a href="#about" onclick="toggleMobileMenu()">About</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        <a href="https://wa.me/919328711196" target="_blank" class="btn btn-primary" onclick="toggleMobileMenu()">💬 Order on WhatsApp</a>
+    </div>
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge"><span class="hero-badge-dot"></span>Handcrafted with Love in India</div>
+                <h1 class="hero-title">Welcome to<br><span class="hero-title-accent">Shreeji Soaps</span></h1>
+                <p class="hero-tagline">Pure Care, Naturally</p>
+                <p class="hero-description">Experience the gentle touch of nature with our handcrafted herbal soaps. Made with pure, skin-friendly ingredients that cleanse, nourish, and rejuvenate your skin naturally.</p>
+                <div class="hero-features">
+                    <div class="hero-feature"><div class="feature-icon">🌿</div><span>100% Natural & Herbal</span></div>
+                    <div class="hero-feature"><div class="feature-icon">🧴</div><span>Gentle for Every Skin</span></div>
+                    <div class="hero-feature"><div class="feature-icon">✨</div><span>Pure Ingredients</span></div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/919328711196" target="_blank" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Order on WhatsApp
+                    </a>
+                    <a href="https://whatsapp.com/channel/0029VbBZ0Pg6mYPPvq8f1W01" target="_blank" class="btn btn-secondary">🔔 Join WhatsApp Channel</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-decoration deco-1"></div>
+                    <div class="hero-decoration deco-2"></div>
+                    <div class="hero-decoration deco-3"></div>
+                    <div class="hero-logo-main"><img src="logo.jpeg" alt="Shreeji Soaps - Pure Care, Naturally"></div>
+                    <span class="floating-element float-1">🍃</span>
+                    <span class="floating-element float-2">🌿</span>
+                    <span class="floating-element float-3">💧</span>
+                    <span class="floating-element float-4">🌱</span>
+                    <span class="floating-element float-5">✨</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products" id="products">
+        <div class="products-bg"></div>
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-label">Our Collection</div>
+                <h2 class="section-title">Natural & Herbal Soaps</h2>
+                <p class="section-subtitle">Discover our curated collection of handcrafted soaps, each formulated with premium natural ingredients for radiant, healthy skin.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card product-neem reveal reveal-delay-1">
+                    <div class="product-icon-wrapper"><div class="product-icon">🌿</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Neem Soap</h3>
+                    <p class="product-benefit">Powerful antibacterial properties help reduce acne & skin infections naturally</p>
+                </div>
+                <div class="product-card product-aloe reveal reveal-delay-2">
+                    <div class="product-icon-wrapper"><div class="product-icon">🪴</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Aloe Vera Soap</h3>
+                    <p class="product-benefit">Deep hydration for soft, fresh skin with natural soothing benefits</p>
+                </div>
+                <div class="product-card product-goat reveal reveal-delay-3">
+                    <div class="product-icon-wrapper"><div class="product-icon">🥛</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Goat Milk Soap</h3>
+                    <p class="product-benefit">Luxurious nourishment for dry skin with gentle, creamy care</p>
+                </div>
+                <div class="product-card product-orange reveal reveal-delay-1">
+                    <div class="product-icon-wrapper"><div class="product-icon">🍊</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Orange Peel Soap</h3>
+                    <p class="product-benefit">Vitamin C rich formula for natural glow & gentle exfoliation</p>
+                </div>
+                <div class="product-card product-redrose reveal reveal-delay-2">
+                    <div class="product-icon-wrapper"><div class="product-icon">🌹</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Red Rose Soap</h3>
+                    <p class="product-benefit">Elegant fragrance with skin-refreshing & glow-enhancing properties</p>
+                </div>
+                <div class="product-card product-pinkrose reveal reveal-delay-3">
+                    <div class="product-icon-wrapper"><div class="product-icon">🌸</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Pink Rose Soap</h3>
+                    <p class="product-benefit">Delicate care with soft floral fragrance for sensitive skin</p>
+                </div>
+                <div class="product-card product-papaya reveal reveal-delay-1">
+                    <div class="product-icon-wrapper"><div class="product-icon">🍈</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Papaya Soap</h3>
+                    <p class="product-benefit">Natural enzymes for effective tan removal & skin brightening</p>
+                </div>
+                <div class="product-card product-tan reveal reveal-delay-2">
+                    <div class="product-icon-wrapper"><div class="product-icon">☀️</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Tan Removal Soap</h3>
+                    <p class="product-benefit">Specially formulated to reduce sun tan & even skin tone</p>
+                </div>
+                <div class="product-card product-multani reveal reveal-delay-3">
+                    <div class="product-icon-wrapper"><div class="product-icon">🏺</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Multani Mitti Soap</h3>
+                    <p class="product-benefit">Traditional clay formula for oil control & deep pore cleansing</p>
+                </div>
+                <div class="product-card product-mulethi reveal reveal-delay-1">
+                    <div class="product-icon-wrapper"><div class="product-icon">🌾</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Mulethi Soap</h3>
+                    <p class="product-benefit">Ayurvedic herb for natural complexion improvement & glow</p>
+                </div>
+                <div class="product-card product-lavender reveal reveal-delay-2">
+                    <div class="product-icon-wrapper"><div class="product-icon">💜</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Lavender Soap</h3>
+                    <p class="product-benefit">Calming aromatherapy experience with soothing skin benefits</p>
+                </div>
+                <div class="product-card product-custom reveal reveal-delay-3">
+                    <div class="product-icon-wrapper"><div class="product-icon">✨</div><div class="product-icon-ring"></div></div>
+                    <h3 class="product-name">Custom Herbal Soaps</h3>
+                    <p class="product-benefit">Personalized formulations available on request for your unique needs</p>
+                </div>
+            </div>
+            <div class="products-cta reveal">
+                <p class="cta-text">Ready to experience the magic of natural skincare?</p>
+                <a href="https://wa.me/919328711196" target="_blank" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Order Now — 9328711196
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about-pattern"></div>
+        <div class="about-container reveal">
+            <div class="section-label">Our Story</div>
+            <h2 class="section-title">About Shreeji Soaps</h2>
+            <img src="logo.jpeg" alt="Shreeji Soaps" class="about-logo">
+            <p class="about-text">Shreeji Soaps is a natural and herbal soap brand crafted with love and care. Our soaps gently cleanse and deeply nourish your skin using pure, skin-friendly ingredients sourced from nature. We believe in natural beauty, honest care, and quality you can trust. Every bar is handcrafted with traditional wisdom and modern expertise to bring you the very best of nature's goodness.</p>
+            <div class="about-values">
+                <div class="value-item"><div class="value-icon">🌿</div><span class="value-text">100% Natural</span></div>
+                <div class="value-item"><div class="value-icon">🤲</div><span class="value-text">Handcrafted</span></div>
+                <div class="value-item"><div class="value-icon">💚</div><span class="value-text">Skin-Friendly</span></div>
+                <div class="value-item"><div class="value-icon">🐰</div><span class="value-text">Cruelty-Free</span></div>
+                <div class="value-item"><div class="value-icon">♻️</div><span class="value-text">Eco-Conscious</span></div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="section-header reveal">
+                <div class="section-label">Get in Touch</div>
+                <h2 class="section-title">Contact & Connect</h2>
+                <p class="section-subtitle">Have questions or ready to order? Reach out through any of these channels — we'd love to hear from you!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3>📍 Contact Details</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📲</div>
+                        <div class="contact-details">
+                            <div class="contact-label">WhatsApp / Call</div>
+                            <div class="contact-value"><a href="tel:+919328711196">+91 93287 11196</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Alternate Number</div>
+                            <div class="contact-value"><a href="tel:+919326762951">+91 93267 62951</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📸</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Instagram</div>
+                            <div class="contact-value"><a href="https://www.instagram.com/rakhilalwani_?utm_source=qr&igsh=MWU1c2kwMzUxMXlrdQ==" target="_blank">@rakhilalwani_</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Location</div>
+                            <div class="contact-value">India 🇮🇳</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-buttons reveal">
+                    <a href="https://wa.me/919328711196" target="_blank" class="contact-btn btn-whatsapp">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        💬 Order on WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/rakhilalwani_?utm_source=qr&igsh=MWU1c2kwMzUxMXlrdQ==" target="_blank" class="contact-btn btn-instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        📸 Follow on Instagram
+                    </a>
+                    <a href="https://whatsapp.com/channel/0029VbBZ0Pg6mYPPvq8f1W01" target="_blank" class="contact-btn btn-channel">🔔 Join WhatsApp Channel</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="logo.jpeg" alt="Shreeji Soaps" class="footer-logo">
+            <p class="footer-tagline">Pure Care, Naturally</p>
+            <div class="footer-social">
+                <a href="https://wa.me/919328711196" target="_blank" class="social-link" title="WhatsApp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/rakhilalwani_?utm_source=qr&igsh=MWU1c2kwMzUxMXlrdQ==" target="_blank" class="social-link" title="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbBZ0Pg6mYPPvq8f1W01" target="_blank" class="social-link" title="WhatsApp Channel">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                </a>
+            </div>
+            <div class="footer-bottom"><p>© 2025 Shreeji Soaps. All rights reserved. Made with 💚 in India</p></div>
+        </div>
+    </footer>
+    <div class="floating-whatsapp">
+        <span class="floating-tooltip">Chat with us!</span>
+        <a href="https://wa.me/919328711196" target="_blank" title="Order on WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+    </div>
+    <script>
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 120) element.classList.add('active');
+            });
+        }
+        window.addEventListener('scroll', reveal);
+        reveal();
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+        // WhatsApp redirect for product cards
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const soapName = this.querySelector('.product-name').textContent.trim();
+                const message = `Hi! I'm interested in ordering ${soapName}`;
+                const whatsappUrl = `https://wa.me/919328711196?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+        });
+    </script>
+</body>
+</html>
